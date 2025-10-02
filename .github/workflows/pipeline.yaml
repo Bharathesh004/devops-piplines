@@ -3,7 +3,8 @@ name: CI Pipeline
 # This workflow will build and test a Node.js project using GitHub Actions.
 on:
   push:
-    branches:[ main ]
+    branches:
+      - main
   
 jobs:
   build:
